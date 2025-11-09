@@ -1,0 +1,113 @@
+/* קביעת עיצוב טקסט */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-image: url('choco.jpg');
+    background-size: cover;        /* שהתמונה תכסה את כל המסך */
+    background-position: center;   /* ממורכזת */
+    background-attachment: fixed;  /* שלא תזוז עם הגלילה */
+    background-repeat: no-repeat;  /* שלא תשתכפל */
+    color: #333;
+}
+
+
+h1, h2 {
+    text-align: center; /* יישור כותרות למרכז */
+    color: #0f0a0d; /* צבע טקסט לכותרות */
+}
+
+p {
+    font-size: 16px; /* גודל גופן לפסקאות */
+    text-align: justify; /* יישור פסקאות מצדדים */
+}
+
+/* עיצוב גבולות ורקעים */
+header {
+    background-color: #e59fd4; /* צבע רקע לכותרת עליונה */
+    color: rgb(8, 6, 6); /* צבע טקסט לכותרת עליונה */
+    padding: 20px 0; /* רווח פנימי מעל ומתחת לכותרת */
+    border-radius: 0 0 15px 15px; /* קצוות מעוגלים לכותרת */
+}
+
+nav {
+    background-color: #edeab5; /* צבע רקע לתפריט הניווט */
+    color: rgb(11, 3, 3); /* צבע טקסט בתפריט */
+    padding: 10px 0; /* רווח פנימי לתפריט */
+    text-align: center; /* יישור הטקסט במרכז */
+    border-radius: 5px; /* קצוות מעוגלים לתפריט */
+    margin: 20px 0; /* רווחים למעלה ולמטה */
+}
+
+nav ul {
+    list-style-type: none; /* ביטול סימני רשימה */
+    margin: 0; /* ביטול רווחים חיצוניים */
+    padding: 0; /* ביטול רווחים פנימיים */
+}
+
+nav ul li {
+    display: inline-block; /* הצגת פריטי הרשימה בשורה אחת */
+    margin-right: 20px; /* רווח בין פריטי הרשימה */
+}
+
+nav ul li a {
+    color: rgb(3, 0, 0); /* צבע טקסט של קישורים */
+    text-decoration: none; /* ביטול קו תחתון בקישורים */
+    font-size: 18px; /* גודל גופן של הקישורים */
+}
+
+nav ul li a:hover {
+    text-decoration: underline; /* קו תחתון כשמעבירים את העכבר מעל לקישור */
+}
+
+footer {
+    text-align: center; /* יישור הטקסט לכיוון המרכז */
+    background-color: #edeab5; /* צבע רקע לכותרת התחתונה */
+    color: rgb(12, 2, 2); /* צבע טקסט לכותרת התחתונה */
+    padding: 10px 0; /* רווח פנימי לכותרת התחתונה */
+    margin-top: 30px; /* רווח עליון לכותרת התחתונה */
+    border-radius: 5px; /* קצוות מעוגלים לכותרת התחתונה */
+}
+
+footer p {
+    font-size: 14px; /* גודל גופן לכיתוב בכותרת התחתונה */
+}
+
+/* פריסת עמוד ומיקומים */
+.content {
+    max-width: 900px; /* קביעת רוחב מרבי לאזור התוכן */
+    margin: 0 auto; /* ממרכז את אזור התוכן */
+    padding: 20px; /* רווח פנימי לאזור התוכן */
+    background-color: white; /* צבע רקע לבן לאזור התוכן */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* צל לאזור התוכן */
+    border-radius: 5px; /* קצוות מעוגלים לאזור התוכן */
+}
+
+/* הודעת תודה לאחר שליחת הזמנה */
+.thank-you-message {
+    display: none;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: #e7f9e9;
+    border: 1px solid #fcfc6f;
+    color: #10100b;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    direction: rtl;
+    max-width: 600px;
+}
+
+/* מציג את ההודעה כשנשלחת טופס */
+:target.thank-you-message {
+    display: block;
+}
+
+section {
+    background-color: rgba(255, 255, 255, 0.85); /* רקע לבן שקוף עדין */
+    padding: 20px 30px; /* רווח פנימי מסביב לטקסט */
+    border-radius: 15px; /* פינות מעוגלות */
+    max-width: 900px; /* מגביל את הרוחב כדי שלא יתפזר על כל המסך */
+    margin: 40px auto; /* ממקם באמצע הדף */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* מוסיף עומק עדין */
+    text-align: center; /* ממקם את המלל באמצע */
+}
