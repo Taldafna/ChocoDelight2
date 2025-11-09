@@ -23,7 +23,7 @@
 
   <section class="order-form">
     <h2>טופס הזמנה חדש</h2>
-<form action="#thank-you" method="POST">
+<form onsubmit="showThankYou(event)">
         <label for="name">שם מלא:</label>
         <input type="text" id="name" name="name" required>
 
@@ -53,6 +53,13 @@
     <footer>
 <p>© 2025 מערכת ChocoDelight. כל הזכויות שמורות.</p>
     </footer>
+
+<script>
+function showThankYou(event) {
+  event.preventDefault(); // מונע טעינה מחדש של הדף
+  document.getElementById("thank-you").style.display = "block"; // מציג את הודעת התודה
+}
+</script>
 
 </body>
 </html>
